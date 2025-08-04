@@ -3,6 +3,7 @@ import { Route, Router,Routes } from 'react-router-dom'
 import Home from './components/Home'
 import Chips from './pages/Chips'
 import Accordion from './pages/Accordion'
+import GetDay from './pages/GetDay'
 
 function App() {
   const items = [
@@ -24,7 +25,7 @@ function App() {
   },
 ];
   return (
-    <div>
+    <div >
       <div className="my-6 text-center ">
         <h1 className="text-4xl font-serif font-medium text-gray-700">
           <span className="text-amber-900">React </span>
@@ -35,6 +36,7 @@ function App() {
         <Route path='/' element={<Home/>}/>
         <Route path='/chips' element={<Chips/>}/>
         <Route path='/accordion' element={<Accordion items={items}/>}/>
+         <Route path='/getday' element={<GetDay />}/>
       </Routes>
     </div>
   )

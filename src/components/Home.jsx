@@ -14,6 +14,10 @@ function Home() {
         to="/accordion"
         className="text-gray-700 mb-3 hover:text-red-500 font-medium text-2xl"
         >Accordion</NavLink>
+        <NavLink 
+        to="/getday"
+        className="text-gray-700 mb-3 hover:text-red-500 font-medium text-2xl"
+        >Get Weekday</NavLink>
 
       </div>
     </div>
