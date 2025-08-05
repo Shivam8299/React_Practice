@@ -4,6 +4,7 @@ import Home from './components/Home'
 import Chips from './pages/Chips'
 import Accordion from './pages/Accordion'
 import GetDay from './pages/GetDay'
+import ReadMore from './pages/ReadMore'
 
 function App() {
   const items = [
@@ -24,6 +25,7 @@ function App() {
     content: "Build full-stack apps with React and Node.js."
   },
 ];
+let text = "React is a popular JavaScript library developed by Facebook for building user interfaces, especially single-page applications. It allows developers to create reusable UI components that efficiently update and render as data changes. One of React’s key features is the virtual DOM, which improves performance by minimizing direct manipulation of the actual DOM."
   return (
     <div >
       <div className="my-6 text-center ">
@@ -36,7 +38,9 @@ function App() {
         <Route path='/' element={<Home/>}/>
         <Route path='/chips' element={<Chips/>}/>
         <Route path='/accordion' element={<Accordion items={items}/>}/>
-         <Route path='/getday' element={<GetDay />}/>
+        <Route path='/getday' element={<GetDay />}/>
+        <Route path='/readmore' element={<ReadMore text={text} />}/>
+
       </Routes>
     </div>
   )
